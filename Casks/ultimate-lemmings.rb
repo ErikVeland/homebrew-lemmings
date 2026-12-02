@@ -1,6 +1,6 @@
 cask "ultimate-lemmings" do
-  version "2.9,118"
-  sha256 "ea843bcd657180521fcd1306d5b5d172e6bf8e1b6e5345982e9c3ed02941706b"
+  version "3.0,120"
+  sha256 "1d07e88ac1dca7d29690e2342f5f10776e1b6970937e4102b661e934abb73cf4"
 
   url "https://github.com/ErikVeland/Lemmings/releases/download/v#{version.csv.first}/UltimateLemmings-#{version.csv.first}-build#{version.csv.second}-slim.zip"
   name "Ultimate Lemmings"
